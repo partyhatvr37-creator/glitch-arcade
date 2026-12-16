@@ -4,7 +4,7 @@ const games=[
 {id:'mario',name:"Mario’s Madness V2",art:'MADNESS',symbol:'✦',color:'#ff7650',bg:'#34131d',desc:'Full mod',url:'https://kbhgames.com/game/fnf-vs-marios-madness/embed'},
 {id:'cartoon',name:'FNF vs Cartoon Cat V2',art:'CARTOON',symbol:'☾',color:'#bfc4d6',bg:'#21212b',desc:'Full mod',url:'https://kbhgames.com/game/fnf-vs-cartoon-cat-2-full-mod/embed',ratio:'16/10'},
 {id:'pibby',name:'FNF Pibby Corrupted',art:'CORRUPTED',symbol:'▦',color:'#c55aff',bg:'#132631',desc:'Full mod',url:'https://kbhgames.com/game/friday-night-funkin-pibby-corrupted/embed'},
-{id:'system-override',name:'SYSTEM_OVERRIDE',art:'SYSTEM_OVERRIDE',symbol:'▣',color:'#65f4d4',bg:'#102b31',desc:'Web edition · 4 songs · Story & Freeplay',page:'system-override/index.html',ratio:'16/10'},
+{id:'system-override',name:'SYSTEM_OVERRIDE',art:'SYSTEM_\nOVERRIDE',symbol:'▣',color:'#65f4d4',bg:'#102b31',desc:'Web V2 · 6 songs · Story & Freeplay',page:'system-override/index.html',ratio:'16/10'},
 {id:'beats',name:'Pixel Beats V2',art:'PIXEL BEATS',symbol:'♫',color:'#cf8eff',bg:'#22113f',desc:'3 songs · Story Mode & Freeplay',page:'pixel-beats-v2.html',ratio:'16/10'},
 {id:'runner',name:'Neon Runner',art:'NEON RUNNER',symbol:'ϟ',color:'#5af5cd',bg:'#092b31',desc:'Jump over neon obstacles'},
 {id:'glitch',name:'Glitch Attack',art:'GLITCH ATTACK',symbol:'⌖',color:'#ffae70',bg:'#32202b',desc:'Dodge falling glitch blocks'}

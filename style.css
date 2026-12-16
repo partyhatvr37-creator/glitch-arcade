@@ -8,3 +8,5 @@
 #touch button{min-height:40px;pointer-events:auto}
 @media(pointer:fine){#touch{display:none}#original .game-ui{bottom:0}}
 .card:has(.art-title) .art-title { overflow-wrap:anywhere; }
+
+.art-title{white-space:pre-line}
